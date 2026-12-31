@@ -1,0 +1,37 @@
+.navbar {
+  background: #15345b;
+  color: white;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  height: auto;
+  min-height: 64px;
+  padding: 12px 24px;
+}
+
+.brand {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.username {
+  font-size: 14px;
+}
+
+.dashboard-content {
+  min-height: calc(100dvh - 64px);
+  background: #eef2f7;
+  padding: 32px;
+  box-sizing: border-box;
+}
+
+.welcome-card {
+  max-width: 800px;
+  padding: 24px;
+  margin: auto;
+  background: white;
+}

@@ -1,0 +1,64 @@
+<div class="login-container">
+
+  <mat-card class="login-card">
+
+    <mat-card-header>
+      <mat-card-title>R&D Portal</mat-card-title>
+      <mat-card-subtitle>Sign in to your account</mat-card-subtitle>
+    </mat-card-header>
+
+    <mat-card-content>
+
+      <form #loginForm="ngForm" (ngSubmit)="onLogin()">
+
+        <mat-form-field appearance="outline">
+
+          <mat-label>Username</mat-label>
+
+          <input
+            matInput
+            type="text"
+            name="username"
+            [(ngModel)]="username"
+            autocomplete="username"
+            required
+          />
+
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+
+          <mat-label>Password</mat-label>
+
+          <input
+            matInput
+            type="password"
+            name="password"
+            [(ngModel)]="password"
+            autocomplete="current-password"
+            required
+          />
+
+        </mat-form-field>
+
+        @if (errorMessage()) {
+          <p class="error-message" role="alert">
+            {{ errorMessage() }}
+          </p>
+        }
+
+        <button
+          mat-flat-button
+          type="submit"
+          [disabled]="loginForm.invalid || loading()"
+        >
+          {{ loading() ? 'Signing in...' : 'Sign In' }}
+        </button>
+
+      </form>
+
+    </mat-card-content>
+
+  </mat-card>
+
+</div>

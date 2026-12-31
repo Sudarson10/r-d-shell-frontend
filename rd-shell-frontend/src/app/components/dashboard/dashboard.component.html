@@ -1,0 +1,47 @@
+<mat-toolbar class="navbar">
+
+  <span class="brand">R&D Portal</span>
+
+  <button mat-button disabled>
+    User Management
+  </button>
+
+  <span class="spacer"></span>
+
+  <span class="username">
+    {{ user()?.username }}
+  </span>
+
+  <button mat-flat-button (click)="logout()">
+    Logout
+  </button>
+
+</mat-toolbar>
+
+<main class="dashboard-content">
+
+  <mat-card class="welcome-card">
+
+    <mat-card-header>
+      <mat-card-title>
+        Welcome, {{ user()?.username }}
+      </mat-card-title>
+
+      <mat-card-subtitle>
+        Role: {{ user()?.role }}
+      </mat-card-subtitle>
+    </mat-card-header>
+
+    <mat-card-content>
+
+      <p>You have successfully logged in.</p>
+
+      <h3>User Management</h3>
+
+      <p>The user management microfrontend will be integrated here.</p>
+
+    </mat-card-content>
+
+  </mat-card>
+
+</main>
